@@ -35,8 +35,8 @@ jobs:
       matrix:
         os: [ubuntu-24.04, ubuntu-26.04]
         robotology:
-        - { yarp: yarp-3.12, cmake: 3.22.x }
         - { yarp: yarp-4.0, cmake: 3.22.x }
+        - { yarp: yarp-4.1, cmake: 3.22.x }
         - { yarp: master, cmake: 3.22.x }
         compiler:
         - { cc: gcc, cxx: g++ }

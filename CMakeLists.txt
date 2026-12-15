@@ -28,11 +28,7 @@ list(APPEND CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/cmake
 
 # Hard dependencies.
 find_package(YCM 0.11 REQUIRED)
-set(_yarp_components os dev)
-find_package(YARP 3.12 QUIET COMPONENTS ${_yarp_components})
-if(NOT YARP_FOUND)
-    find_package(YARP 4.0 REQUIRED COMPONENTS ${_yarp_components})
-endif()
+find_package(YARP 4.0 REQUIRED COMPONENTS os dev)
 find_package(orocos_kdl 1.4 REQUIRED) # before kin-dyn due to ROS installation
 find_package(ROBOTICSLAB_KINEMATICS_DYNAMICS REQUIRED)
 
